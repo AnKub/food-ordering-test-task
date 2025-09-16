@@ -17,8 +17,4 @@
 4. **General**
    - Project dependencies installed and project structure set up as described in the assignment.
 
----
 
-## How to run
-
-See the original assignment instructions for backend, frontend, and admin setup.
